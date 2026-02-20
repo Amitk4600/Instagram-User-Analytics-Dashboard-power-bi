@@ -1,0 +1,31 @@
+# ==============================
+# Ignore Data Folder (Large Files)
+# ==============================
+data/
+
+# ==============================
+# Jupyter Notebook Checkpoints
+# ==============================
+.ipynb_checkpoints/
+.virtual_documents/
+
+# ==============================
+# Anaconda / Environment Files
+# ==============================
+anaconda_projects/
+.env
+venv/
+__pycache__/
+
+# ==============================
+# System Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Log & Temp Files
+# ==============================
+*.log
+*.tmp
+*.bak
